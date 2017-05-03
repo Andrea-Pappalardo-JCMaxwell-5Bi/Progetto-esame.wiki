@@ -4,7 +4,7 @@ Documentazione del progetto d'esame.
 
 Italiano: Giuseppe Ungaretti (vita + poesia e guerra) 
 
-* Giuseppe Ungaretti (Vita)
+* Vita
 
 1) [Giuseppe Ungaretti Vita (prima parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngaretti.html)
 
