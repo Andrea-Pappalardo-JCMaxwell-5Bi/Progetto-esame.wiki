@@ -57,14 +57,14 @@ Informatica e Matematica: La macchina di Turing + Esempio
 * [Esempio](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/EsempiomacchinadiTuring.html)
 
 
-Sistemi e Reti e Matematica
+Sistemi e Reti e Matematica: Crittografia (asimmetrica e simmetrica) + Alan Turing (esperienza da crittografo)
 * Crittografia (asimmetrica e simmetrica)
 * Alan Turing (esperienza da crittografo)
 
 
-Inglese
+Inglese: Alan Turing
 
-* Alan Turing (inglese)
+* Alan Turing (vita in inglese)
 
 1) [Alan Turing Inglese (prima parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameAlanTuring(inglese).html)
 
@@ -76,4 +76,4 @@ Inglese
 Gestione Progetto: Le 5 fasi del ciclo di vita che ho utilizzato per il progetto
 
 
-TST
+TST: Progettazione Tesina/Progetto
