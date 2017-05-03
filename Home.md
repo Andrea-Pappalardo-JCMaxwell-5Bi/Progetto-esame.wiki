@@ -4,7 +4,7 @@ Documentazione del progetto d'esame.
 
 Italiano: Giuseppe Ungaretti (vita + poesia e guerra) 
 
-* Vita
+* Giuseppe Ungaretti (Vita)
 
 1) [Giuseppe Ungaretti Vita (prima parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngaretti.html)
 
@@ -46,7 +46,7 @@ Informatica e Matematica: La macchina di Turing + Esempio
 
 * [Esempio](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/EsempiomacchinadiTuring.html)
 
-* _[Sistemi e Reti e Matematica]_
+Sistemi e Reti e Matematica
 * _[Inglese]_
 * _[Gestione Progetto]_
 * _[TST]_
