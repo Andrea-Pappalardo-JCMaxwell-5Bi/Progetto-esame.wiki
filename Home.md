@@ -64,7 +64,7 @@ Sistemi e Reti e Matematica: Crittografia (asimmetrica e simmetrica) + Alan Turi
 
 Inglese: Alan Turing
 
-* Alan Turing (vita in inglese)
+* Vita in inglese
 
 1) [Alan Turing Inglese (prima parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameAlanTuring(inglese).html)
 
