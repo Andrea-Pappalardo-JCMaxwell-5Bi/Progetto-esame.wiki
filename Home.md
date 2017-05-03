@@ -2,7 +2,7 @@ Documentazione del progetto d'esame.
 
 * [Home Page](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsame.html)
 
-Italiano: Giuseppe Ungaretti 
+Italiano: Giuseppe Ungaretti (vita + poesia e guerra) 
 
 * Vita
 
@@ -32,7 +32,7 @@ Storia: E finalmente "Enigma" fu svelato
 
 Informatica,Sistemi e Reti e Matematica: Alan Turing (vita)
 
-1) [Alan Turing vita (prima parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameAlanTuring.html)
+1) [Alan Turing Vita (prima parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameAlanTuring.html)
 
 2) [Alan Turing Vita (seconda parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameAlanTuringSecondaParte.html)
 
@@ -40,7 +40,12 @@ Informatica,Sistemi e Reti e Matematica: Alan Turing (vita)
 
 4) [Alan Turing Vita (quarta parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameAlanTuringQuartaParte.html)
 
-* _[Informatica e Matematica]_
+Informatica e Matematica: La macchina di Turing + Esempio 
+
+1) [La macchina di Turing](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameLaMacchinadiTuring.html) 
+
+2) [Esempio](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/EsempiomacchinadiTuring.html)
+
 * _[Sistemi e Reti e Matematica]_
 * _[Inglese]_
 * _[Gestione Progetto]_
