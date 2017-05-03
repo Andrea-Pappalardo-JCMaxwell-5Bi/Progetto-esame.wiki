@@ -1,11 +1,13 @@
 Documentazione del progetto d'esame.
 
+Questo é l'elenco della versione "sito web" della tesina, con scritto le materie e gli argomenti con codici che rappresentano le pagine che verrano visualizzate davanti agli insegnanti sotto forma di Power Point.  
+
 La Home Page
 
 * [Home Page](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsame.html)
 
 
-Italiano: Giuseppe Ungaretti (vita + poesia e guerra) 
+Italiano: Giuseppe Ungaretti 
 
 * Vita
 
@@ -35,9 +37,9 @@ Italiano: Giuseppe Ungaretti (vita + poesia e guerra)
 Storia: E finalmente "Enigma" fu svelato
 
 
-Informatica, Sistemi e Reti e Matematica
+Informatica, Sistemi e Reti e Matematica : Alan Turing
 
-* Alan Turing (vita)
+* Vita
 
 1) [Alan Turing Vita (prima parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameAlanTuring.html)
 
@@ -48,7 +50,7 @@ Informatica, Sistemi e Reti e Matematica
 4) [Alan Turing Vita (quarta parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameAlanTuringQuartaParte.html)
 
 
-Informatica e Matematica: La macchina di Turing + Esempio 
+Informatica e Matematica: La macchina di Turing + Esempio
 
 * [La macchina di Turing](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameLaMacchinadiTuring.html) 
 
@@ -70,7 +72,8 @@ Inglese
 
 3) [Alan Turing Inglese (terza parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameAlanTuring(inglese)TerzaParte.html)
 
-Gestione Progetto
+
+Gestione Progetto: Le 5 fasi del ciclo di vita che ho utilizzato per il progetto
 
 
 TST
