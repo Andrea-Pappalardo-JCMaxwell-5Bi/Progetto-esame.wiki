@@ -62,6 +62,13 @@ Sistemi e Reti e Matematica
 
 Inglese
 
+* Alan Turing (inglese)
+
+1) [Alan Turing Inglese (prima parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameAlanTuring(inglese).html)
+
+2) [Alan Turing Inglese (seconda parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameAlanTuring(inglese)SecondaParte.html)
+
+3) [Alan Turing Inglese (terza parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameAlanTuring(inglese)TerzaParte.html)
 
 Gestione Progetto
 
