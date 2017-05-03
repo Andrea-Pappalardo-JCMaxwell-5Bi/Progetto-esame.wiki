@@ -32,13 +32,13 @@ Storia: E finalmente "Enigma" fu svelato
 
 Informatica, Sistemi e Reti e Matematica: Alan Turing (vita)
 
-* [Alan Turing Vita (prima parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameAlanTuring.html)
+1) [Alan Turing Vita (prima parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameAlanTuring.html)
 
-* [Alan Turing Vita (seconda parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameAlanTuringSecondaParte.html)
+2) [Alan Turing Vita (seconda parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameAlanTuringSecondaParte.html)
 
-* [Alan Turing Vita (terza parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/edit/master/SitoWebEsameAlanTuringTerzaParte.html)
+3) [Alan Turing Vita (terza parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/edit/master/SitoWebEsameAlanTuringTerzaParte.html)
 
-* [Alan Turing Vita (quarta parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameAlanTuringQuartaParte.html)
+4) [Alan Turing Vita (quarta parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameAlanTuringQuartaParte.html)
 
 Informatica e Matematica: La macchina di Turing + Esempio 
 
