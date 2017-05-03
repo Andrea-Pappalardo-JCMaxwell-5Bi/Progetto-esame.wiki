@@ -1,5 +1,7 @@
 Documentazione del progetto d'esame.
 
+La Home Page
+
 * [Home Page](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsame.html)
 
 Italiano: Giuseppe Ungaretti (vita + poesia e guerra) 
@@ -30,7 +32,9 @@ Italiano: Giuseppe Ungaretti (vita + poesia e guerra)
 
 Storia: E finalmente "Enigma" fu svelato
 
-Informatica, Sistemi e Reti e Matematica: Alan Turing (vita)
+Informatica, Sistemi e Reti e Matematica
+
+* Alan Turing (vita)
 
 1) [Alan Turing Vita (prima parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameAlanTuring.html)
 
