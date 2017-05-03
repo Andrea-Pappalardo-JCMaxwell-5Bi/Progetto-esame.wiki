@@ -18,7 +18,16 @@ Italiano: Giuseppe Ungaretti
 
 6) [Giuseppe Ungaretti Vita(Sesta parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngarettiVitaSestaParte.html)
 
-Poesia e guerra
+* Poesia e guerra
+
+1) [Giuseppe Ungaretti Poesia e guerra (prima parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngarettiSecondaParte.html)
+
+2) [Giuseppe Ungaretti Poesia e guerra (seconda parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngarettiTerzaParte.html)
+
+3) [Giuseppe Ungaretti Poesia e guerra (terza parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngarettiQuartaParte.html)
+
+4) [Giuseppe Ungaretti Poesia e guerra(quarta parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngarettiQuintaParte.html)
+
 * _[Storia]_
 * _[Informatica,Sistemi e Reti e Matematica]_
 * _[Informatica e Matematica]_
