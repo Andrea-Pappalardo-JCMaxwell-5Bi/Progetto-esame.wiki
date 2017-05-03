@@ -4,6 +4,7 @@ La Home Page
 
 * [Home Page](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsame.html)
 
+
 Italiano: Giuseppe Ungaretti (vita + poesia e guerra) 
 
 * Vita
@@ -30,7 +31,9 @@ Italiano: Giuseppe Ungaretti (vita + poesia e guerra)
 
 4) [Giuseppe Ungaretti Poesia e guerra (quarta parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngarettiQuintaParte.html)
 
+
 Storia: E finalmente "Enigma" fu svelato
+
 
 Informatica, Sistemi e Reti e Matematica
 
@@ -44,13 +47,23 @@ Informatica, Sistemi e Reti e Matematica
 
 4) [Alan Turing Vita (quarta parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameAlanTuringQuartaParte.html)
 
+
 Informatica e Matematica: La macchina di Turing + Esempio 
 
 * [La macchina di Turing](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameLaMacchinadiTuring.html) 
 
 * [Esempio](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/EsempiomacchinadiTuring.html)
 
+
 Sistemi e Reti e Matematica
-* _[Inglese]_
-* _[Gestione Progetto]_
-* _[TST]_
+* Crittografia (asimmetrica e simmetrica)
+* Alan Turing (esperienza da crittografo)
+
+
+Inglese
+
+
+Gestione Progetto
+
+
+TST
