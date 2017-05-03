@@ -2,7 +2,7 @@ Documentazione del progetto d'esame.
 
 * [Home Page](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsame.html)
 
-Italiano: Giuseppe Ungaretti 
+- Italiano: Giuseppe Ungaretti 
 
 * Vita
 
