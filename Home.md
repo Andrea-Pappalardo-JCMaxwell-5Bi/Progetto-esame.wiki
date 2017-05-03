@@ -19,7 +19,7 @@ Vita
 
 Poesia e guerra
 * _[Storia]_
-* _[Informatica,Sistemi e Reti]_
+* _[Informatica,Sistemi e Reti e Matematica]_
 * _[Informatica e Matematica]_
 * _[Sistemi e Reti e Matematica]_
 * _[Inglese]_
