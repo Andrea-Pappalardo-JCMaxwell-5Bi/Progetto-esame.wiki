@@ -1,9 +1,9 @@
 Documentazione del progetto d'esame.
 
 * [Home Page](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsame.html)
-* Italiano 
+* Italiano Giuseppe Ungaretti 
 
-Giuseppe Ungaretti (vita)
+Vita
 
 1) _[Giuseppe Ungaretti Vita(prima parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngaretti.html)_
 
