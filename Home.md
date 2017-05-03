@@ -5,19 +5,19 @@ Documentazione del progetto d'esame.
 
 Vita
 
-1) _[Giuseppe Ungaretti Vita(prima parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngaretti.html)_
+1) [Giuseppe Ungaretti Vita(prima parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngaretti.html)
 
-2) _[Giuseppe Ungaretti Vita(seconda parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngarettiVitaSecondaParte.html)_
+2) [Giuseppe Ungaretti Vita(seconda parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngarettiVitaSecondaParte.html)
 
-3) _[Giuseppe Ungaretti Vita(terza parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngarettiVitaTerzaParte.html)_
+3) [Giuseppe Ungaretti Vita(terza parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngarettiVitaTerzaParte.html)
 
-4) _[Giuseppe Ungaretti Vita(Quarta Parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngarettiVitaQuartaParte.html)_
+4) [Giuseppe Ungaretti Vita(Quarta Parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngarettiVitaQuartaParte.html)
 
-5) _[Giuseppe Ungaretti Vita(Quinta Parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngarettiVitaQuintaParte.html)_
+5) [Giuseppe Ungaretti Vita(Quinta Parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngarettiVitaQuintaParte.html)
 
-6) _[Giuseppe Ungaretti Vita(Sesta parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngarettiVitaSestaParte.html)_
+6) [Giuseppe Ungaretti Vita(Sesta parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngarettiVitaSestaParte.html)
 
-
+Poesia e guerra
 * _[Storia]_
 * _[Informatica,Sistemi e Reti]_
 * _[Informatica e Matematica]_
