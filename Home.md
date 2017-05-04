@@ -52,13 +52,13 @@ Informatica, Sistemi e Reti e Matematica : Alan Turing
 
 Informatica e Matematica: La macchina di Turing + Esempio
 
-*La macchina di Turing
+* La macchina di Turing
 
 1) [La macchina di Turing (prima parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameLaMacchinadiTuring.html)
 
 2) [La macchina di Turing (Seconda Parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameLaMacchinadiTuringSecondaParte.html)
 
-*Esempio
+* Esempio
 
 
 Sistemi e Reti e Matematica: Crittografia (asimmetrica e simmetrica) + Alan Turing (esperienza da crittografo)
