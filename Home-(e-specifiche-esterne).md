@@ -1,6 +1,8 @@
 Documentazione del progetto d'esame.
 
-Questo é l'elenco della versione "sito web" della tesina, con scritto le materie e gli argomenti con i codici che rappresentano le pagine (con dentro i testi e le immagini) che verrano visualizzate agli insegnanti sotto forma di Power Point.  
+Questo é l'elenco della versione "sito web" della tesina, con scritto le materie e gli argomenti con i codici che rappresentano le pagine (con dentro i testi e le immagini) che verrano visualizzate agli insegnanti sotto forma di Power Point.
+  
+I codici presenti in questa pagina sono anche definite come specifiche esterne. 
 
 La Home Page
 
