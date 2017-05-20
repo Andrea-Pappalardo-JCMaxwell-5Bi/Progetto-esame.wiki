@@ -4,12 +4,10 @@ Il sito deve essere in grado di presentare la tesina che ho realizzato su Word e
 * Avere un'area dove possiamo inserire i pulsanti che ci permettono di andare avanti (o indietro) con le pagine;
 
 Nel realizzare il sito ho dovuto sviluppare un numero di pagine che rappresentano il testo dell'argomento delle materie:
-* Italiano: Giuseppe Ungaretti: vita + poesia e guerra (-vita: 6 pagine 
-                                                        -poesia e guerra: 4 pagine)
+* Italiano: Giuseppe Ungaretti: vita + poesia e guerra (vita: 6 pagine + poesia e guerra: 4 pagine)
 * Storia: Enigma (pagine)
 * Informatica , sistemi e reti e matematica: Alan Turing (4 pagine)
-* Informatica e matematica: La macchina di Turing + Esempio (-La macchina di Turing: 2 pagine
-                                                             -Esempio: 1 pagina) 
+* Informatica e matematica: La macchina di Turing + Esempio (La macchina di Turing: 2 pagine + Esempio: 1 pagina) 
 * Sistemi e reti e matematica: Crittografia (pagine)
 * Inglese: Alan Turing (3 pagine)
 * Gestione progetto (5 pagine)
