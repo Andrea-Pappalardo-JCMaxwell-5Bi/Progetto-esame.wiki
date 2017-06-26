@@ -16,17 +16,17 @@ Italiano: Giuseppe Ungaretti
 
 * Vita
 
-1)[Giuseppe Ungaretti (prima parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/home_giuseppe_ungaretti.html)
+1) [Giuseppe Ungaretti (prima parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/home_giuseppe_ungaretti.html)
 
-2)[Giuseppe Ungaretti (seconda parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/giuseppe_ungaretti_2.html)
+2) [Giuseppe Ungaretti (seconda parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/giuseppe_ungaretti_2.html)
 
-3)[Giuseppe Ungaretti (terza parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/giuseppe_ungaretti_3.html)
+3) [Giuseppe Ungaretti (terza parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/giuseppe_ungaretti_3.html)
 
-4)[Giuseppe Ungaretti (quarta parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/giuseppe_ungaretti_4.html)
+4) [Giuseppe Ungaretti (quarta parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/giuseppe_ungaretti_4.html)
 
-5)[Giuseppe Ungaretti (quinta parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/giuseppe_ungaretti_5.html)
+5) [Giuseppe Ungaretti (quinta parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/giuseppe_ungaretti_5.html)
 
-6)[Giuseppe Ungaretti (sesta parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/giuseppe_ungaretti_6.html)
+6) [Giuseppe Ungaretti (sesta parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/giuseppe_ungaretti_6.html)
 
 * Poesia e guerra
 
