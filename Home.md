@@ -13,7 +13,7 @@ Italiano: Giuseppe Ungaretti
 
 * Vita
 
-1)[Giuseppe Ungaretti (prima parte)] (https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/home_giuseppe_ungaretti.html)
+1)(https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/home_giuseppe_ungaretti.html)
 
 2)
 * Poesia e guerra
