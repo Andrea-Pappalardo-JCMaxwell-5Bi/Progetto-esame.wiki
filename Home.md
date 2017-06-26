@@ -13,18 +13,9 @@ Italiano: Giuseppe Ungaretti
 
 * Vita
 
-1) [Giuseppe Ungaretti Vita (prima parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngaretti.html)
+1)[Giuseppe Ungaretti (prima parte)] [https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/home_giuseppe_ungaretti.html](Giuseppe Ungaretti (prima parte))
 
-2) [Giuseppe Ungaretti Vita (seconda parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngarettiVitaSecondaParte.html)
-
-3) [Giuseppe Ungaretti Vita (terza parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngarettiVitaTerzaParte.html)
-
-4) [Giuseppe Ungaretti Vita (quarta Parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngarettiVitaQuartaParte.html)
-
-5) [Giuseppe Ungaretti Vita (quinta Parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngarettiVitaQuintaParte.html)
-
-6) [Giuseppe Ungaretti Vita (sesta parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngarettiVitaSestaParte.html)
-
+2)
 * Poesia e guerra
 
 1) [Giuseppe Ungaretti Poesia e guerra (prima parte)](https://github.com/Andrea-Pappalardo-JCMaxwell-5Bi/Progetto-esame/blob/master/SitowebEsameGiuseppeUngarettiSecondaParte.html)
