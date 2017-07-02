@@ -5,13 +5,13 @@ Il sito deve essere in grado di presentare la tesina che ho realizzato su Word e
 
 Nel realizzare il sito ho dovuto sviluppare un numero di pagine che rappresentano il testo dell'argomento delle materie:
 * Italiano: Giuseppe Ungaretti: vita + poesia e guerra (vita: 6 pagine + poesia e guerra: 4 pagine)
-* Storia: Enigma (pagine)
+* Storia: La storia di Enigma (3 pagine)
 * Informatica , sistemi e reti e matematica: Alan Turing (4 pagine)
 * Informatica e matematica: La macchina di Turing + Esempio (La macchina di Turing: 2 pagine + Esempio: 1 pagina) 
-* Sistemi e reti e matematica: Crittografia (pagine)
+* Sistemi e reti e matematica: Crittografia e firma digitale (crittografia: 8 pagine + firma digitale: 2 pagine)
 * Inglese: Alan Turing (3 pagine)
-* Gestione progetto (5 pagine)
-* TPSIT: GITHUB (pagine)
+* Gestione progetto: (5 pagine)
+
 
 Il progetto viene svolto grazie all'utilizzo di notepad++, di cui sono presenti alcuni aspetti importanti e complessi, e sono:
 
